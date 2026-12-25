@@ -71,8 +71,8 @@ Two haplotypes share a segment identical by descent (IBD) when they inherit it f
 
 | Archive | When to use it |
 |---|---|
-| `simVCF_IBD_reference.zip` (72.8 MB) | Start here to evaluate IBD detection. The five files in `benchmark/` contain reference IBD intervals of at least 200 consecutive SNPs shared by haplotypes from different individuals. The archive also contains all inputs and scripts needed to rebuild both sets of intervals. |
-| `simVCF_IBD_all_pairs.zip` (439.6 MB) | Use the five files in `pairs/` to examine intervals of any length, study uncertainty or compare the two haplotypes of the same individual. |
+| [simVCF_IBD_reference.zip](https://github.com/EdBreen/BayesR3-R-code/releases/download/simVCF-IBD-v1.0/simVCF_IBD_reference.zip) (72.8 MB) | Start here to evaluate IBD detection. The five files in `benchmark/` contain reference IBD intervals of at least 200 consecutive SNPs shared by haplotypes from different individuals. The archive also contains all inputs and scripts needed to rebuild both sets of intervals. |
+| [simVCF_IBD_all_pairs.zip](https://github.com/EdBreen/BayesR3-R-code/releases/download/simVCF-IBD-v1.0/simVCF_IBD_all_pairs.zip) (439.6 MB) | Use the five files in `pairs/` to examine intervals of any length, study uncertainty or compare the two haplotypes of the same individual. |
 
 ### How the database was constructed
 
